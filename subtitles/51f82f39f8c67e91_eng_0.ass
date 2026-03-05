@@ -1,0 +1,382 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:05.24,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.08,0:00:08.16,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.24,0:00:11.36,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:11.96,0:00:14.16,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:14.24,0:00:17.20,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.48,0:00:21.04,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.68,0:00:25.24,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.84,0:00:28.40,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.48,0:00:31.36,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.44,0:00:34.36,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.44,0:00:37.28,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.36,0:00:43.00,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:29.52,0:01:34.36,Default,,0,0,0,,{\an8}Prepare yourselves to face\Nthe Trio of Justice!
+Dialogue: 0,0:01:36.76,0:01:38.40,Default,,0,0,0,,You're too late!
+Dialogue: 0,0:01:38.48,0:01:40.04,Default,,0,0,0,,Oh no! Iwan!
+Dialogue: 0,0:01:40.12,0:01:41.32,Default,,0,0,0,,Transform this cocoon!
+Dialogue: 0,0:01:41.40,0:01:45.36,Default,,0,0,0,,Molecular Transformation Powers!
+Dialogue: 0,0:01:46.64,0:01:49.52,Default,,0,0,0,,Arise, Earth Dragon!
+Dialogue: 0,0:01:50.24,0:01:52.48,Default,,0,0,0,,-The Combo Movement!\N-The Combo Movement!
+Dialogue: 0,0:02:09.04,0:02:10.72,Default,,0,0,0,,I hope this works.
+Dialogue: 0,0:02:18.88,0:02:22.20,Default,,0,0,0,,I'll bring you back, Probe, I promise!
+Dialogue: 0,0:02:23.60,0:02:24.64,Default,,0,0,0,,Here, Boss.
+Dialogue: 0,0:02:56.16,0:02:59.20,Default,,0,0,0,,I hope this power core\Ncan become your new source of energy.
+Dialogue: 0,0:03:03.24,0:03:04.72,Default,,0,0,0,,{\an8}We hope that you succeed, Mr. Boss.
+Dialogue: 0,0:03:06.36,0:03:09.44,Default,,0,0,0,,Come back to me, Probe! Come back to me!
+Dialogue: 0,0:03:13.48,0:03:14.68,Default,,0,0,0,,Energy level 70 percent.
+Dialogue: 0,0:03:16.76,0:03:18.08,Default,,0,0,0,,Eighty percent.
+Dialogue: 0,0:03:19.24,0:03:20.40,Default,,0,0,0,,Ninety percent.
+Dialogue: 0,0:03:22.72,0:03:27.80,Default,,0,0,0,,It's all coming together now. I did it!
+Dialogue: 0,0:03:28.84,0:03:29.68,Default,,0,0,0,,FAILED
+Dialogue: 0,0:03:32.44,0:03:35.36,Default,,0,0,0,,No!
+Dialogue: 0,0:03:39.64,0:03:43.80,Default,,0,0,0,,It looks like the power source that\Nwe obtained is not compatible with Probe.
+Dialogue: 0,0:03:44.68,0:03:46.64,Default,,0,0,0,,Even though you're just a robot,
+Dialogue: 0,0:03:47.84,0:03:50.44,Default,,0,0,0,,you still stayed by my side.
+Dialogue: 0,0:03:51.00,0:03:53.56,Default,,0,0,0,,Who's going to entertain me after this?
+Dialogue: 0,0:03:53.64,0:03:55.84,Default,,0,0,0,,Don't worry, Boss!\NI can help you with that!
+Dialogue: 0,0:03:55.92,0:03:57.64,Default,,0,0,0,,Ouch.
+Dialogue: 0,0:03:58.76,0:04:02.44,Default,,0,0,0,,You're nowhere near as funny as Probe.
+Dialogue: 0,0:04:06.56,0:04:09.40,Default,,0,0,0,,Who am I going to throw this cup at now?
+Dialogue: 0,0:04:09.48,0:04:11.04,Default,,0,0,0,,{\an8}Let me be your new Probe.
+Dialogue: 0,0:04:11.12,0:04:13.92,Default,,0,0,0,,But you're not even a robot.
+Dialogue: 0,0:04:17.04,0:04:18.68,Default,,0,0,0,,We need to find a way to help him.
+Dialogue: 0,0:04:18.76,0:04:20.32,Default,,0,0,0,,{\an8}Isn't there anyone who could help?
+Dialogue: 0,0:04:21.12,0:04:22.20,Default,,0,0,0,,Who could there be?
+Dialogue: 0,0:04:22.28,0:04:23.64,Default,,0,0,0,,I know!
+Dialogue: 0,0:04:27.56,0:04:31.00,Default,,0,0,0,,What's wrong with our teacher?\NHe's keeps grinning.
+Dialogue: 0,0:04:31.08,0:04:32.40,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:04:33.40,0:04:34.56,Default,,0,0,0,,Enough, Teacher!
+Dialogue: 0,0:04:34.64,0:04:36.80,Default,,0,0,0,,You've been laughing nonstop\Nfor 30 minutes!
+Dialogue: 0,0:04:38.76,0:04:41.80,Default,,0,0,0,,She's right. What's going on?
+Dialogue: 0,0:04:42.72,0:04:44.24,Default,,0,0,0,,You really want to know?
+Dialogue: 0,0:04:44.32,0:04:45.52,Default,,0,0,0,,-Yes.\N-Yes.
+Dialogue: 0,0:04:48.04,0:04:50.32,Default,,0,0,0,,You won't regret this decision, will you?
+Dialogue: 0,0:04:50.40,0:04:52.36,Default,,0,0,0,,Spit it out already, Teacher.
+Dialogue: 0,0:04:52.44,0:04:56.08,Default,,0,0,0,,All right. I have no choice\Nbut to tell you everything.
+Dialogue: 0,0:04:56.16,0:04:57.40,Default,,0,0,0,,Oh, what are we going to do?
+Dialogue: 0,0:04:57.48,0:05:00.92,Default,,0,0,0,,The results of your mathematics exam!
+Dialogue: 0,0:05:01.00,0:05:01.96,Default,,0,0,0,,Results?
+Dialogue: 0,0:05:02.04,0:05:03.40,Default,,0,0,0,,{\an8}Results of our math exam?
+Dialogue: 0,0:05:05.12,0:05:08.04,Default,,0,0,0,,Not so eager now, are you?
+Dialogue: 0,0:05:08.12,0:05:14.36,Default,,0,0,0,,Did you think I had forgotten\Nabout the exam you sat?
+Dialogue: 0,0:05:14.44,0:05:17.76,Default,,0,0,0,,What lies in my strong right hand is
+Dialogue: 0,0:05:17.84,0:05:22.72,Default,,0,0,0,,the date of your mathematics examination!
+Dialogue: 0,0:05:22.80,0:05:25.52,Default,,0,0,0,,{\an8}-No!\N-No!
+Dialogue: 0,0:05:27.00,0:05:29.76,Default,,0,0,0,,It doesn't look too good. Not good at all.
+Dialogue: 0,0:05:31.24,0:05:32.88,Default,,0,0,0,,Who got first place?
+Dialogue: 0,0:05:33.92,0:05:36.84,Default,,0,0,0,,The one who got first in this exam is--
+Dialogue: 0,0:05:36.92,0:05:38.96,Default,,0,0,0,,-It must be me!\N-No, it's me!
+Dialogue: 0,0:05:39.04,0:05:41.32,Default,,0,0,0,,-I am the one!\N-No, I am!
+Dialogue: 0,0:05:43.12,0:05:44.40,Default,,0,0,0,,It has begun.
+Dialogue: 0,0:05:44.48,0:05:46.32,Default,,0,0,0,,The student who got first is…
+Dialogue: 0,0:05:49.24,0:05:51.88,Default,,0,0,0,,Me? I got first place?
+Dialogue: 0,0:05:51.96,0:05:53.20,Default,,0,0,0,,Yes, young one.
+Dialogue: 0,0:05:53.80,0:05:55.36,Default,,0,0,0,,You are definitely first
+Dialogue: 0,0:05:55.44,0:05:56.52,Default,,0,0,0,,from the bottom.
+Dialogue: 0,0:05:59.68,0:06:00.88,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:06:01.60,0:06:03.04,Default,,0,0,0,,You got me.
+Dialogue: 0,0:06:04.60,0:06:07.52,Default,,0,0,0,,Did you really believe that\Nit would be you?
+Dialogue: 0,0:06:07.60,0:06:10.56,Default,,0,0,0,,Number one is none other than
+Dialogue: 0,0:06:15.44,0:06:17.24,Default,,0,0,0,,In your face, BoBoiBoy!
+Dialogue: 0,0:06:17.32,0:06:19.88,Default,,0,0,0,,You can see clearly that\NI am better than you.
+Dialogue: 0,0:06:19.96,0:06:21.48,Default,,0,0,0,,What a show-off.
+Dialogue: 0,0:06:21.56,0:06:23.20,Default,,0,0,0,,It's all right, don't be sad.
+Dialogue: 0,0:06:23.28,0:06:25.52,Default,,0,0,0,,I'll teach you next time\Nsince I'm so good.
+Dialogue: 0,0:06:25.60,0:06:27.88,Default,,0,0,0,,How dare he take our rightful place!
+Dialogue: 0,0:06:27.96,0:06:30.76,Default,,0,0,0,,We should teach\Nthis spiky-haired kid a lesson!
+Dialogue: 0,0:06:31.44,0:06:34.32,Default,,0,0,0,,Protect me, BoBoiBoy. Protect me.
+Dialogue: 0,0:06:34.40,0:06:36.28,Default,,0,0,0,,Calm down, Ying. Calm down, Yaya.
+Dialogue: 0,0:06:37.96,0:06:43.32,Default,,0,0,0,,While he is number one,\Nhis score is only 39 percent!
+Dialogue: 0,0:06:43.40,0:06:46.48,Default,,0,0,0,,F-A-I-L-E-D. Failed!
+Dialogue: 0,0:06:47.68,0:06:48.96,Default,,0,0,0,,What's the meaning of this?
+Dialogue: 0,0:06:49.04,0:06:52.28,Default,,0,0,0,,The meaning behind all of this\Nis clear and obvious.
+Dialogue: 0,0:06:52.36,0:06:56.24,Default,,0,0,0,,It means all of you failed.\NWhat were you doing when was teaching?
+Dialogue: 0,0:06:56.32,0:06:58.92,Default,,0,0,0,,Now, look at your marks!
+Dialogue: 0,0:06:59.00,0:07:01.52,Default,,0,0,0,,BoBoiBoy, 29 percent.
+Dialogue: 0,0:07:02.48,0:07:05.04,Default,,0,0,0,,I'm ten percent smarter than you.
+Dialogue: 0,0:07:05.12,0:07:06.04,Default,,0,0,0,,Yeah right.
+Dialogue: 0,0:07:06.12,0:07:09.96,Default,,0,0,0,,{\an8}Yaya and Ying, 38,9 percent.
+Dialogue: 0,0:07:10.04,0:07:13.56,Default,,0,0,0,,We were so close.\NYou'll pay for this, Fang.
+Dialogue: 0,0:07:13.64,0:07:16.08,Default,,0,0,0,,And the others, you failed!
+Dialogue: 0,0:07:16.16,0:07:17.52,Default,,0,0,0,,{\an8}You too.
+Dialogue: 0,0:07:17.60,0:07:19.76,Default,,0,0,0,,{\an8}What a disappointment!
+Dialogue: 0,0:07:19.84,0:07:21.68,Default,,0,0,0,,How did I do, sir?
+Dialogue: 0,0:07:21.76,0:07:25.16,Default,,0,0,0,,You scored negative 17 percent!
+Dialogue: 0,0:07:26.36,0:07:29.44,Default,,0,0,0,,Negative? How am I going to tell Dad?
+Dialogue: 0,0:07:29.52,0:07:32.88,Default,,0,0,0,,That's true.\NYour son got the worst marks of them all.
+Dialogue: 0,0:07:32.96,0:07:37.04,Default,,0,0,0,,It's all his fault yes, yes,\Nit's negative points.
+Dialogue: 0,0:07:37.12,0:07:38.80,Default,,0,0,0,,I will try my best to help.
+Dialogue: 0,0:07:38.88,0:07:42.12,Default,,0,0,0,,Okay, I'll tell him. Don't worry.
+Dialogue: 0,0:07:43.88,0:07:46.96,Default,,0,0,0,,It's okay. Now you don't have to\Ntell your dad about it.
+Dialogue: 0,0:07:47.04,0:07:49.20,Default,,0,0,0,,Did my dad say anything?
+Dialogue: 0,0:07:49.28,0:07:52.24,Default,,0,0,0,,-He said "kepish"!\N-"Kepish"?
+Dialogue: 0,0:07:52.88,0:07:55.16,Default,,0,0,0,,Ouch! That hurts, sir!
+Dialogue: 0,0:07:56.40,0:08:00.44,Default,,0,0,0,,Remember, your dad asked me to do that.\NI'm only doing my job.
+Dialogue: 0,0:08:01.44,0:08:04.68,Default,,0,0,0,,Oh, wait. There is one last\Nmathematics result left.
+Dialogue: 0,0:08:04.76,0:08:07.52,Default,,0,0,0,,{\an8}Abdul Du Dul, 20 percent.
+Dialogue: 0,0:08:07.60,0:08:09.24,Default,,0,0,0,,That's Adu Du.
+Dialogue: 0,0:08:09.32,0:08:12.84,Default,,0,0,0,,It doesn't matter.\NHe sat for the examination.
+Dialogue: 0,0:08:12.92,0:08:15.60,Default,,0,0,0,,Anyone who sits any of my examinations
+Dialogue: 0,0:08:15.68,0:08:19.76,Default,,0,0,0,,automatically becomes one of my students.
+Dialogue: 0,0:08:19.84,0:08:21.60,Default,,0,0,0,,But he's the reason we failed!
+Dialogue: 0,0:08:21.68,0:08:25.00,Default,,0,0,0,,She's right!\NHe tried everything to make us fail!
+Dialogue: 0,0:08:25.08,0:08:28.04,Default,,0,0,0,,Justice does not accept excuses!
+Dialogue: 0,0:08:28.12,0:08:30.52,Default,,0,0,0,,The fact is, you guys still failed.
+Dialogue: 0,0:08:30.60,0:08:34.56,Default,,0,0,0,,None of us have ever failed\Nyour mathematics papers before.
+Dialogue: 0,0:08:34.64,0:08:36.56,Default,,0,0,0,,Never bring up the past.
+Dialogue: 0,0:08:36.64,0:08:40.60,Default,,0,0,0,,We've never failed!\NWe did well on all the previous exams.
+Dialogue: 0,0:08:40.68,0:08:42.52,Default,,0,0,0,,Except for BoBoiBoy.
+Dialogue: 0,0:08:42.60,0:08:45.08,Default,,0,0,0,,What are you talking about?\NI've never failed!
+Dialogue: 0,0:08:46.24,0:08:49.52,Default,,0,0,0,,You think you're really smart, huh?\NIf that's the case--
+Dialogue: 0,0:08:49.60,0:08:52.16,Default,,0,0,0,,Fang! I want you to count from one to 30.
+Dialogue: 0,0:08:52.24,0:08:53.88,Default,,0,0,0,,Without errors!
+Dialogue: 0,0:08:53.96,0:08:58.24,Default,,0,0,0,,Are you serious, sir? I can count\Nfrom one to 30 without even thinking.
+Dialogue: 0,0:08:59.16,0:09:01.20,Default,,0,0,0,,Without even thinking eh? Okay, we'll see.
+Dialogue: 0,0:09:02.64,0:09:07.04,Default,,0,0,0,,One, two, three, four, five, six, seven,\Neight, nine, ten, eleven…
+Dialogue: 0,0:09:07.12,0:09:12.64,Default,,0,0,0,,{\an8}Seven, 12, 18, 300,\Na hundred thousand million!
+Dialogue: 0,0:09:13.56,0:09:18.52,Default,,0,0,0,,Enough! If you're so smart,\Nhow come you couldn't even count to 30!
+Dialogue: 0,0:09:19.84,0:09:22.04,Default,,0,0,0,,That's not fair.
+Dialogue: 0,0:09:22.12,0:09:23.72,Default,,0,0,0,,From now on,
+Dialogue: 0,0:09:23.80,0:09:28.48,Default,,0,0,0,,all of you need to attend\Nextra mathematics classes.
+Dialogue: 0,0:09:28.56,0:09:29.56,Default,,0,0,0,,Extra classes?
+Dialogue: 0,0:09:29.64,0:09:35.28,Default,,0,0,0,,Yes! Starting from tomorrow,\Nthey will be held every Wednesday.
+Dialogue: 0,0:09:35.36,0:09:37.44,Default,,0,0,0,,Attendance is compulsory,
+Dialogue: 0,0:09:37.52,0:09:39.84,Default,,0,0,0,,including that Abdul Du Dul kid.
+Dialogue: 0,0:09:39.92,0:09:42.88,Default,,0,0,0,,If any of you don't come,\NI will give an F to everyone.
+Dialogue: 0,0:09:42.96,0:09:45.08,Default,,0,0,0,,{\an8}For life!
+Dialogue: 0,0:09:48.68,0:09:51.32,Default,,0,0,0,,Boss, we've got a great idea.
+Dialogue: 0,0:09:51.40,0:09:53.36,Default,,0,0,0,,Idea? What idea?
+Dialogue: 0,0:09:53.44,0:09:55.64,Default,,0,0,0,,The goat has contacted someone\Nwho could help you.
+Dialogue: 0,0:09:55.72,0:09:57.52,Default,,0,0,0,,Someone who can help me?
+Dialogue: 0,0:09:57.60,0:09:59.88,Default,,0,0,0,,Who could he possibly call to help--?
+Dialogue: 0,0:09:59.96,0:10:02.00,Default,,0,0,0,,{\i1}Hello, how are you?{\i0}
+Dialogue: 0,0:10:02.08,0:10:04.92,Default,,0,0,0,,{\i1}It's been a while since we last met.{\i0}\N{\i1}I've missed you so much.{\i0}
+Dialogue: 0,0:10:05.00,0:10:07.08,Default,,0,0,0,,How could he call you?
+Dialogue: 0,0:10:07.16,0:10:11.60,Default,,0,0,0,,{\i1}By using a phone, of course.{\i0}\N{\i1}Isn't this the 21st century?{\i0}
+Dialogue: 0,0:10:11.68,0:10:15.52,Default,,0,0,0,,What I meant was, how were you able\Nto understand what he was saying?
+Dialogue: 0,0:10:15.60,0:10:18.84,Default,,0,0,0,,Don't you remember?\NI'm the one who sold that goat to you.
+Dialogue: 0,0:10:18.92,0:10:23.00,Default,,0,0,0,,It's pretty obvious that I actually speak\Na little Goat myself. Look.
+Dialogue: 0,0:10:23.08,0:10:25.28,Default,,0,0,0,,{\an8}-Thank you, Mr. Goat.\N-You're welcome.
+Dialogue: 0,0:10:25.36,0:10:27.52,Default,,0,0,0,,{\i1}Did you hear that?{\i0}\N{\i1}He said, "You're welcome!"{\i0}
+Dialogue: 0,0:10:27.60,0:10:31.08,Default,,0,0,0,,I understand him too!\NBut what are you doing here?
+Dialogue: 0,0:10:31.16,0:10:33.44,Default,,0,0,0,,{\i1}Is this how you treat an old friend?{\i0}
+Dialogue: 0,0:10:34.96,0:10:40.00,Default,,0,0,0,,{\i1}Just because I'm a box-headed alien, that{\i0}\N{\i1}doesn't mean I deserve such treatment.{\i0}
+Dialogue: 0,0:10:40.08,0:10:40.92,Default,,0,0,0,,{\i1}You wound me, sir.{\i0}
+Dialogue: 0,0:10:42.24,0:10:47.60,Default,,0,0,0,,{\i1}It's okay. I sincerely offer my assistance{\i0}\N{\i1}to help you get your friend back.{\i0}
+Dialogue: 0,0:10:47.68,0:10:50.80,Default,,0,0,0,,My friend? My best friend? Who?
+Dialogue: 0,0:10:50.88,0:10:53.32,Default,,0,0,0,,{\i1}That robot guy. What was his name? Robey?{\i0}
+Dialogue: 0,0:10:53.40,0:10:55.80,Default,,0,0,0,,Since when did I have\Na friend named Robey?
+Dialogue: 0,0:10:55.88,0:10:58.16,Default,,0,0,0,,I can't believe\Nyou've forgotten about him.
+Dialogue: 0,0:10:58.24,0:11:00.08,Default,,0,0,0,,Come on, the purple robot!
+Dialogue: 0,0:11:02.84,0:11:05.60,Default,,0,0,0,,Yes, Probe. Robey, Probe. Same thing.
+Dialogue: 0,0:11:05.68,0:11:08.44,Default,,0,0,0,,You can bring Probe back?
+Dialogue: 0,0:11:08.52,0:11:13.68,Default,,0,0,0,,{\i1}Isn't he a robot? Of course{\i0}\N{\i1}I can fix him and bring him back!{\i0}
+Dialogue: 0,0:11:13.76,0:11:16.36,Default,,0,0,0,,How are you planning to do that?
+Dialogue: 0,0:11:16.44,0:11:18.56,Default,,0,0,0,,It's simple, sir! Just buy a new one!
+Dialogue: 0,0:11:18.64,0:11:21.36,Default,,0,0,0,,Introducing the all-new\NRobey XL9000 Robot.
+Dialogue: 0,0:11:22.96,0:11:26.28,Default,,0,0,0,,What's the meaning of this?\NYou said you could fix him!
+Dialogue: 0,0:11:26.36,0:11:31.76,Default,,0,0,0,,{\i1}Oh, sorry! You never know if someone{\i0}\N{\i1}wants a new one. Worth a shot.{\i0}
+Dialogue: 0,0:11:31.84,0:11:34.88,Default,,0,0,0,,I don't want another robot!\NI want Probe fixed!
+Dialogue: 0,0:11:34.96,0:11:39.16,Default,,0,0,0,,It's okay, don't get mad. I completely\Nunderstand your sentimental attachment.
+Dialogue: 0,0:11:39.24,0:11:42.36,Default,,0,0,0,,Please, let me take a look at your robot\Nto see the damage.
+Dialogue: 0,0:11:42.44,0:11:47.32,Default,,0,0,0,,I've tried everything I can think of\Nto get him working with this core.
+Dialogue: 0,0:11:48.88,0:11:50.60,Default,,0,0,0,,Nothing works.
+Dialogue: 0,0:11:53.48,0:11:55.52,Default,,0,0,0,,This explains it.
+Dialogue: 0,0:11:55.60,0:11:57.64,Default,,0,0,0,,{\i1}The core that you're using{\i0}\N{\i1}is way too advanced.{\i0}
+Dialogue: 0,0:11:57.72,0:12:00.60,Default,,0,0,0,,{\i1}It is not compatible with Probe.{\i0}
+Dialogue: 0,0:12:00.68,0:12:03.80,Default,,0,0,0,,But why not?\NBoth of them are destroyer robots.
+Dialogue: 0,0:12:03.88,0:12:08.00,Default,,0,0,0,,{\i1}They are both destroyer robots.{\i0}\N{\i1}But this one is top-of-the-line!{\i0}
+Dialogue: 0,0:12:08.08,0:12:11.96,Default,,0,0,0,,I don't get it! Wasn't replacing\Nthe core supposed to work?
+Dialogue: 0,0:12:12.04,0:12:16.88,Default,,0,0,0,,How am I going to explain this\Nin the least offensive way?
+Dialogue: 0,0:12:17.84,0:12:22.28,Default,,0,0,0,,Think of it this way. That DAISE robot\Nis equivalent to a fighter jet.
+Dialogue: 0,0:12:22.36,0:12:25.84,Default,,0,0,0,,While that Robey of yours is more of a--
+Dialogue: 0,0:12:25.92,0:12:26.92,Default,,0,0,0,,Like a car?
+Dialogue: 0,0:12:27.00,0:12:28.52,Default,,0,0,0,,-No.\N-So what, then?
+Dialogue: 0,0:12:28.60,0:12:30.32,Default,,0,0,0,,Like a banana.
+Dialogue: 0,0:12:30.40,0:12:33.32,Default,,0,0,0,,A banana?\NThat's not even in the same category!
+Dialogue: 0,0:12:33.40,0:12:35.08,Default,,0,0,0,,You got it!
+Dialogue: 0,0:12:35.16,0:12:38.84,Default,,0,0,0,,I don't have to explain the difference\Nbetween a fighter jet and a banana.
+Dialogue: 0,0:12:38.92,0:12:40.88,Default,,0,0,0,,Then what are we going to do?
+Dialogue: 0,0:12:40.96,0:12:47.52,Default,,0,0,0,,That's why we need the\NFighter Jet to Banana Converter SX7650!
+Dialogue: 0,0:12:47.60,0:12:48.84,Default,,0,0,0,,{\an8}He's lying, Mr. Boss.
+Dialogue: 0,0:12:48.92,0:12:51.20,Default,,0,0,0,,What? You're lying to me!
+Dialogue: 0,0:12:51.28,0:12:53.04,Default,,0,0,0,,{\i1}I wouldn't do such a thing!{\i0}
+Dialogue: 0,0:12:54.36,0:12:56.40,Default,,0,0,0,,I'm very upset.
+Dialogue: 0,0:12:56.48,0:12:58.88,Default,,0,0,0,,Not only was I treated like an animal,
+Dialogue: 0,0:12:58.96,0:13:01.76,Default,,0,0,0,,{\i1}but now an animal is mocking me.{\i0}
+Dialogue: 0,0:13:01.84,0:13:03.08,Default,,0,0,0,,{\an8}Don't try to trick him!
+Dialogue: 0,0:13:04.20,0:13:09.76,Default,,0,0,0,,It's okay. Why don't we try\Nthe ordinary power converter?
+Dialogue: 0,0:13:09.84,0:13:14.44,Default,,0,0,0,,Now you have a common energy converter.\NI smell something fishy.
+Dialogue: 0,0:13:14.52,0:13:17.80,Default,,0,0,0,,{\i1}If this is how I'm being treated,{\i0}\N{\i1}we should call off this deal.{\i0}
+Dialogue: 0,0:13:17.88,0:13:19.04,Default,,0,0,0,,Wait!
+Dialogue: 0,0:13:19.12,0:13:20.32,Default,,0,0,0,,{\i1}Got you there!{\i0}
+Dialogue: 0,0:13:20.40,0:13:23.28,Default,,0,0,0,,{\i1}Do you want to fix Probe or not?{\i0}\N{\i1}If not, I'll just go back.{\i0}
+Dialogue: 0,0:13:24.00,0:13:26.56,Default,,0,0,0,,I would give anything to bring him back!
+Dialogue: 0,0:13:26.64,0:13:29.20,Default,,0,0,0,,Glad to hear that.
+Dialogue: 0,0:13:30.52,0:13:32.92,Default,,0,0,0,,Do you still have his old energy core?
+Dialogue: 0,0:13:33.00,0:13:34.72,Default,,0,0,0,,I do. Hold on.
+Dialogue: 0,0:13:39.16,0:13:40.00,Default,,0,0,0,,Here it is.
+Dialogue: 0,0:13:40.64,0:13:45.24,Default,,0,0,0,,{\i1}Now, you just have to transfer the energy{\i0}\N{\i1}from one core to the other!{\i0}
+Dialogue: 0,0:13:45.32,0:13:48.12,Default,,0,0,0,,What are you waiting for?\NHurry up! Give me that converter!
+Dialogue: 0,0:13:48.20,0:13:52.12,Default,,0,0,0,,{\i1}Wait. Let's sit down and discuss{\i0}\N{\i1}the price first, shall we?{\i0}
+Dialogue: 0,0:13:52.20,0:13:54.04,Default,,0,0,0,,The price?
+Dialogue: 0,0:13:54.12,0:13:56.08,Default,,0,0,0,,{\an8}TOK ABA AND BOBOIBOY'S COCOA SHOP
+Dialogue: 0,0:13:56.16,0:13:57.52,Default,,0,0,0,,{\an8}We're done for, BoBoiBoy!
+Dialogue: 0,0:13:59.56,0:14:01.00,Default,,0,0,0,,What are we going to do, Gopal?
+Dialogue: 0,0:14:01.08,0:14:02.56,Default,,0,0,0,,I don't know, BoBoiBoy.
+Dialogue: 0,0:14:02.64,0:14:05.00,Default,,0,0,0,,How am I going to explain\Nthis negative 17 percent!
+Dialogue: 0,0:14:05.72,0:14:08.52,Default,,0,0,0,,What negative 17 percent\Nare you talking about, Gopal?
+Dialogue: 0,0:14:09.24,0:14:11.44,Default,,0,0,0,,It's about that football match last night.
+Dialogue: 0,0:14:11.52,0:14:13.76,Default,,0,0,0,,You can't score a negative\Nin a football game.
+Dialogue: 0,0:14:17.84,0:14:20.56,Default,,0,0,0,,Just spill it!\NIt's no use trying to trick me.
+Dialogue: 0,0:14:20.64,0:14:22.16,Default,,0,0,0,,Actually--
+Dialogue: 0,0:14:22.24,0:14:24.80,Default,,0,0,0,,You failed your math exam right?
+Dialogue: 0,0:14:24.88,0:14:27.08,Default,,0,0,0,,How did you know?
+Dialogue: 0,0:14:29.20,0:14:30.08,Default,,0,0,0,,Have a drink.
+Dialogue: 0,0:14:30.16,0:14:32.80,Default,,0,0,0,,I'm sorry.\NI didn't mean to disappoint you.
+Dialogue: 0,0:14:32.88,0:14:35.32,Default,,0,0,0,,Just whoop him, Tok Aba.
+Dialogue: 0,0:14:37.28,0:14:39.28,Default,,0,0,0,,I only want the best for you.
+Dialogue: 0,0:14:39.36,0:14:41.88,Default,,0,0,0,,You need to change your ways\Nand think about your future--
+Dialogue: 0,0:14:45.72,0:14:47.32,Default,,0,0,0,,Think about whose future?
+Dialogue: 0,0:14:47.40,0:14:48.64,Default,,0,0,0,,Dad?
+Dialogue: 0,0:14:49.56,0:14:51.24,Default,,0,0,0,,I'm sorry, Dad.
+Dialogue: 0,0:14:51.32,0:14:53.32,Default,,0,0,0,,I promise to do better next time!
+Dialogue: 0,0:14:53.40,0:14:56.08,Default,,0,0,0,,Don't make such promises!\NAll you do is play all the time!
+Dialogue: 0,0:14:57.96,0:15:00.32,Default,,0,0,0,,I'll study even harder than before!
+Dialogue: 0,0:15:00.40,0:15:02.20,Default,,0,0,0,,That's enough, Kumar.
+Dialogue: 0,0:15:02.28,0:15:04.92,Default,,0,0,0,,-My grandson also failed.\N-What?
+Dialogue: 0,0:15:06.16,0:15:07.64,Default,,0,0,0,,-We're sorry.\N-We're sorry.
+Dialogue: 0,0:15:07.72,0:15:10.48,Default,,0,0,0,,Cut them some slack, Kumar.\NIt's their first time failing.
+Dialogue: 0,0:15:10.56,0:15:13.52,Default,,0,0,0,,There must be a reason.\NWe need to investigate.
+Dialogue: 0,0:15:13.60,0:15:18.40,Default,,0,0,0,,Tok Aba, this is Detective Kumar.\NThe answer is staring right in your face!
+Dialogue: 0,0:15:18.48,0:15:20.60,Default,,0,0,0,,What's the answer then?
+Dialogue: 0,0:15:20.68,0:15:24.24,Default,,0,0,0,,All they do is play!
+Dialogue: 0,0:15:25.16,0:15:26.64,Default,,0,0,0,,I've talked to their teacher.
+Dialogue: 0,0:15:26.72,0:15:30.12,Default,,0,0,0,,He told me that there was a disturbance\Nduring their examination.
+Dialogue: 0,0:15:30.20,0:15:33.76,Default,,0,0,0,,Tok Aba is right!\NA new kid named Abdul Du Dul disturbed us.
+Dialogue: 0,0:15:33.84,0:15:36.36,Default,,0,0,0,,That's right.\NHis face is green and square.
+Dialogue: 0,0:15:36.44,0:15:40.44,Default,,0,0,0,,What? Is he a ghost or something?
+Dialogue: 0,0:15:40.52,0:15:43.72,Default,,0,0,0,,No! It was Adu Du who disturbed them.
+Dialogue: 0,0:15:43.80,0:15:46.04,Default,,0,0,0,,Tok Aba knows what we're going through.
+Dialogue: 0,0:15:46.12,0:15:47.72,Default,,0,0,0,,That doesn't matter.
+Dialogue: 0,0:15:47.80,0:15:51.24,Default,,0,0,0,,You need to pass your examinations!
+Dialogue: 0,0:15:51.32,0:15:52.80,Default,,0,0,0,,You need to get an A!
+Dialogue: 0,0:15:52.88,0:15:56.76,Default,,0,0,0,,They are going to have extra classes.\NThey'll improve their results.
+Dialogue: 0,0:15:56.84,0:15:59.60,Default,,0,0,0,,-Extra classes?\N-That's right.
+Dialogue: 0,0:16:00.60,0:16:03.80,Default,,0,0,0,,With my uncompromising teaching skills,
+Dialogue: 0,0:16:03.88,0:16:06.80,Default,,0,0,0,,your children will not fail ever again!
+Dialogue: 0,0:16:07.92,0:16:13.52,Default,,0,0,0,,Teacher, please, show my son the way!\NTeach him how to be successful!
+Dialogue: 0,0:16:15.28,0:16:17.28,Default,,0,0,0,,Don't worry, sir.
+Dialogue: 0,0:16:17.36,0:16:19.68,Default,,0,0,0,,The best of men are men at best,
+Dialogue: 0,0:16:19.76,0:16:22.64,Default,,0,0,0,,and with hard work,\Nthey eventually get A's.
+Dialogue: 0,0:16:22.72,0:16:24.48,Default,,0,0,0,,That's not quite right.
+Dialogue: 0,0:16:24.56,0:16:29.44,Default,,0,0,0,,I will turn them into\Nmathematical geniuses!
+Dialogue: 0,0:16:29.52,0:16:31.88,Default,,0,0,0,,Thank you, Teacher.
+Dialogue: 0,0:16:31.96,0:16:35.84,Default,,0,0,0,,All I want in life is\Nto see my Gopal be successful.
+Dialogue: 0,0:16:35.92,0:16:37.28,Default,,0,0,0,,That's why I'm always angry.
+Dialogue: 0,0:16:37.36,0:16:42.80,Default,,0,0,0,,But before that,\Nthey have to find that Abdul Du Dul Du
+Dialogue: 0,0:16:42.88,0:16:46.08,Default,,0,0,0,,and bring him along to class,\Nor the class won't happen!
+Dialogue: 0,0:16:46.16,0:16:49.16,Default,,0,0,0,,But how are we supposed to\Ndrag Adu Du along?
+Dialogue: 0,0:16:49.24,0:16:51.28,Default,,0,0,0,,Yeah. He's not a real student.
+Dialogue: 0,0:16:51.36,0:16:53.80,Default,,0,0,0,,Why don't you take a good look at my face?
+Dialogue: 0,0:16:54.88,0:16:56.32,Default,,0,0,0,,Do I look like I care?
+Dialogue: 0,0:16:56.40,0:16:59.56,Default,,0,0,0,,But it's going to be impossible\Nto get him to agree.
+Dialogue: 0,0:17:00.84,0:17:04.68,Default,,0,0,0,,Go find that ghost and bring him along!
+Dialogue: 0,0:17:07.16,0:17:08.52,Default,,0,0,0,,What are we going to do?
+Dialogue: 0,0:17:08.60,0:17:12.68,Default,,0,0,0,,We have no choice but to go\Nto Adu Du's base and ask him to join.
+Dialogue: 0,0:17:12.76,0:17:16.88,Default,,0,0,0,,But he's an alien. What are the chances\Nof him agreeing to this?
+Dialogue: 0,0:17:19.04,0:17:22.16,Default,,0,0,0,,Give me all of your cocoa! Or else--
+Dialogue: 0,0:17:22.24,0:17:23.84,Default,,0,0,0,,You're my savior!
+Dialogue: 0,0:17:25.56,0:17:26.92,Default,,0,0,0,,What's up?
+Dialogue: 0,0:17:27.00,0:17:28.64,Default,,0,0,0,,You have to help us, Adu Du.
+Dialogue: 0,0:17:28.72,0:17:31.12,Default,,0,0,0,,Why do I have to help you guys?
+Dialogue: 0,0:17:31.20,0:17:34.16,Default,,0,0,0,,We failed our math exam.
+Dialogue: 0,0:17:36.96,0:17:38.32,Default,,0,0,0,,Serves you right!
+Dialogue: 0,0:17:38.40,0:17:43.40,Default,,0,0,0,,Mine and Probe's plan worked.
+Dialogue: 0,0:17:43.48,0:17:45.56,Default,,0,0,0,,Mr. Papa will be holding extra classes,
+Dialogue: 0,0:17:45.64,0:17:48.84,Default,,0,0,0,,but he won't have them\Nunless we bring you along.
+Dialogue: 0,0:17:48.92,0:17:51.28,Default,,0,0,0,,Please, Adu Du! Come to the class with us!
+Dialogue: 0,0:17:51.36,0:17:55.04,Default,,0,0,0,,What do I care about the classes?
+Dialogue: 0,0:17:55.12,0:17:58.44,Default,,0,0,0,,I'm here to take away all of your cocoa!
+Dialogue: 0,0:17:58.52,0:18:03.56,Default,,0,0,0,,It's always cocoa, cocoa, cocoa.\NWhy do you want our cocoa?
+Dialogue: 0,0:18:03.64,0:18:06.92,Default,,0,0,0,,I--
+Dialogue: 0,0:18:07.80,0:18:09.32,Default,,0,0,0,,{\i1}This is hard.{\i0}
+Dialogue: 0,0:18:09.40,0:18:12.60,Default,,0,0,0,,{\i1}I'd do anything to help you.{\i0}
+Dialogue: 0,0:18:12.68,0:18:15.12,Default,,0,0,0,,{\i1}But business is still business.{\i0}
+Dialogue: 0,0:18:15.20,0:18:18.44,Default,,0,0,0,,I need that converter so bad.\NPlease! Give it to me!
+Dialogue: 0,0:18:18.52,0:18:20.08,Default,,0,0,0,,What's the price?
+Dialogue: 0,0:18:20.16,0:18:24.80,Default,,0,0,0,,It's not that expensive.\NLet me calculate it.
+Dialogue: 0,0:18:25.40,0:18:30.92,Default,,0,0,0,,Friends discount, ten percent.\NDiscount for someone in need, 25 percent.
+Dialogue: 0,0:18:31.00,0:18:33.56,Default,,0,0,0,,Another 45 percent\Nbecause we're from the same planet.
+Dialogue: 0,0:18:33.64,0:18:35.00,Default,,0,0,0,,That's a lot of discounts.
+Dialogue: 0,0:18:36.56,0:18:38.80,Default,,0,0,0,,Thank you for the discounts.
+Dialogue: 0,0:18:38.88,0:18:40.24,Default,,0,0,0,,You're welcome.
+Dialogue: 0,0:18:40.32,0:18:43.84,Default,,0,0,0,,The price is only 79 million and 79 cents!
+Dialogue: 0,0:18:46.76,0:18:50.12,Default,,0,0,0,,It costs that much\Neven after all the discounts?
+Dialogue: 0,0:18:50.20,0:18:53.88,Default,,0,0,0,,{\i1}That's nothing.{\i0}\N{\i1}My business only involves millions.{\i0}
+Dialogue: 0,0:18:53.96,0:18:56.04,Default,,0,0,0,,Can't you go any lower?
+Dialogue: 0,0:18:56.12,0:18:58.56,Default,,0,0,0,,This is already a low price.\NIt should be higher.
+Dialogue: 0,0:18:59.88,0:19:01.80,Default,,0,0,0,,{\i1}No, it can't be any lower.{\i0}
+Dialogue: 0,0:19:04.76,0:19:05.92,Default,,0,0,0,,{\an8}This is my best price.
+Dialogue: 0,0:19:06.88,0:19:09.96,Default,,0,0,0,,{\i1}Oh my, your goat{\i0}\N{\i1}is driving a hard bargain!{\i0}
+Dialogue: 0,0:19:11.88,0:19:16.08,Default,,0,0,0,,Fine, only eight million and eight cents.\NYou're going to drive me out of business.
+Dialogue: 0,0:19:16.16,0:19:18.76,Default,,0,0,0,,But I don't have that kind of money.
+Dialogue: 0,0:19:18.84,0:19:19.92,Default,,0,0,0,,Help me.
+Dialogue: 0,0:19:20.92,0:19:24.84,Default,,0,0,0,,{\i1}Can you think of anything{\i0}\N{\i1}that you can trade?{\i0}
+Dialogue: 0,0:19:26.52,0:19:30.00,Default,,0,0,0,,Wait! I could!\NI could get you Tok Aba's cocoa!
+Dialogue: 0,0:19:30.08,0:19:33.48,Default,,0,0,0,,Cocoa energy? For real?
+Dialogue: 0,0:19:33.56,0:19:35.56,Default,,0,0,0,,That energy is extinct.
+Dialogue: 0,0:19:35.64,0:19:38.92,Default,,0,0,0,,I know where to get it.
+Dialogue: 0,0:19:39.00,0:19:40.56,Default,,0,0,0,,But you have to help me.
+Dialogue: 0,0:19:40.64,0:19:44.56,Default,,0,0,0,,{\i1}Anything, as long as you can get me{\i0}\N{\i1}the cocoa that you promised!{\i0}
+Dialogue: 0,0:19:44.64,0:19:46.40,Default,,0,0,0,,I need a new weapon.
+Dialogue: 0,0:19:46.48,0:19:49.64,Default,,0,0,0,,Don't worry. I have the perfect one.
+Dialogue: 0,0:19:50.20,0:19:52.48,Default,,0,0,0,,And that is why I need your cocoa!
+Dialogue: 0,0:19:52.56,0:19:56.28,Default,,0,0,0,,Nothing will stand in the way\Nof me bringing back Probe!
+Dialogue: 0,0:19:56.36,0:19:58.64,Default,,0,0,0,,I'll never let you get your hands\Non Tok Aba's cocoa!
+Dialogue: 0,0:19:58.72,0:20:00.80,Default,,0,0,0,,You think you can stop me?
+Dialogue: 0,0:20:00.88,0:20:03.84,Default,,0,0,0,,I have my new weapon!
+Dialogue: 0,0:20:03.92,0:20:06.32,Default,,0,0,0,,To take all of the cocoa!
+Dialogue: 0,0:20:06.40,0:20:07.56,Default,,0,0,0,,New weapon?
+Dialogue: 0,0:20:09.68,0:20:12.80,Default,,0,0,0,,Cocoa Jumbo! Come on out!
+Dialogue: 0,0:20:17.52,0:20:19.76,Default,,0,0,0,,-Oh no.\N-What is that?
+Dialogue: 0,0:20:22.64,0:20:24.96,Default,,0,0,0,,Eat all of the cocoa! Eat it!
+Dialogue: 0,0:20:28.64,0:20:31.48,Default,,0,0,0,,{\i1}Take my hand{\i0}
+Dialogue: 0,0:20:31.56,0:20:34.96,Default,,0,0,0,,{\i1}We're going on an adventure{\i0}
+Dialogue: 0,0:20:35.04,0:20:38.16,Default,,0,0,0,,{\i1}You'll sure enjoy it somehow{\i0}
+Dialogue: 0,0:20:38.24,0:20:41.84,Default,,0,0,0,,{\i1}There's no better time than now{\i0}
+Dialogue: 0,0:20:41.92,0:20:44.92,Default,,0,0,0,,{\i1}Don't be afraid{\i0}
+Dialogue: 0,0:20:45.00,0:20:48.40,Default,,0,0,0,,{\i1}Just leave your doubts behind{\i0}
+Dialogue: 0,0:20:48.48,0:20:51.56,Default,,0,0,0,,{\i1}It's gonna blow your mind{\i0}
+Dialogue: 0,0:20:51.64,0:20:55.24,Default,,0,0,0,,{\i1}Just let it take you away{\i0}
+Dialogue: 0,0:20:55.32,0:20:58.64,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:58.72,0:21:03.40,Default,,0,0,0,,{\i1}Come on, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:21:03.48,0:21:08.12,Default,,0,0,0,,{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:08.84,0:21:11.84,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:11.92,0:21:15.00,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:15.08,0:21:19.00,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:19.08,0:21:21.96,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:22.04,0:21:25.20,Default,,0,0,0,,{\i1}And I promise at all times{\i0}
+Dialogue: 0,0:21:25.28,0:21:28.64,Default,,0,0,0,,{\i1}I will stay right by your side{\i0}
+Dialogue: 0,0:21:28.72,0:21:31.84,Default,,0,0,0,,{\i1}I'll see you through every time{\i0}
+Dialogue: 0,0:21:31.92,0:21:35.44,Default,,0,0,0,,{\i1}Don't worry, hold on to me tight{\i0}
+Dialogue: 0,0:21:35.52,0:21:38.72,Default,,0,0,0,,{\i1}I will never walk out on you{\i0}
+Dialogue: 0,0:21:38.80,0:21:42.40,Default,,0,0,0,,{\i1}I will never leave!{\i0}
+Dialogue: 0,0:21:42.48,0:21:45.44,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:45.52,0:21:48.84,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:48.92,0:21:52.56,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:52.64,0:21:55.84,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:55.92,0:21:59.64,Default,,0,0,0,,{\i1}Hang on tight{\i0}
